@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header>
+        <div class="container header-content">
+            <h1 class="logo">My Website</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                                    <li><a href="student.html">Student Registration</a></li>     
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+<div class="container">
+  <h1>Student Registration System</h1>
+
+  <!-- FORM -->
+  <div class="form-card">
+    <div class="form-group">
+      <label>Student Name</label>
+      <input type="text" id="name">
+    </div>
+
+    <div class="form-group">
+      <label>Student ID (Unique)</label>
+      <input type="text" id="id">
+    </div>
+
+    <div class="form-group">
+      <label>Email</label>
+      <input type="email" id="email">
+    </div>
+
+    <div class="form-group">
+      <label>Course</label>
+      <input type="text" id="course">
+    </div>
+
+    <button id="submitBtn">Register Student</button>
+    <p id="message"></p>
+  </div>
+
+  <!-- SEARCH -->
+  <div class="search-container">
+    <input type="text" id="search" placeholder="Search by Name, ID or Course">
+  </div>
+
+  <!-- SORT -->
+  <div class="sort-buttons">
+    <button onclick="sortByName()">Sort by Name</button>
+    <button onclick="sortByID()">Sort by ID</button>
+    <button onclick="sortByCourse()">Sort by Course</button>
+  </div>
+
+  <p>Total Students: <span id="total">0</span></p>
+
+  <!-- TABLE -->
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Name</th>
+        <th>ID</th>
+        <th>Email</th>
+        <th>Course</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="studentTable"></tbody>
+  </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

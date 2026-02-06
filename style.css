@@ -1,0 +1,334 @@
+/* =====================
+   RESET & GLOBAL
+===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #ebedeb;
+    color: #333;
+}
+
+/* =====================
+   CONTAINER & TEXT
+===================== */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* =====================
+   HEADER / NAVBAR
+===================== */
+header,
+.header {
+    background: #2563eb;
+    color: white;
+}
+
+.header-content,
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links,
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a,
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-links a:hover,
+nav a:hover,
+.nav-links .active {
+    color: #dbeafe;
+}
+
+/* =====================
+   BUTTONS
+===================== */
+.btn,
+button {
+    background: #2563eb;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover,
+button:hover {
+    background: #1e40af;
+}
+
+/* =====================
+   FORM PAGE
+===================== */
+.form-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+}
+
+#message {
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* =====================
+   TABLE PAGE
+===================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+}
+
+th {
+    background: #2563eb;
+    color: white;
+}
+
+th, td {
+    padding: 8px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+.action-btn {
+    padding: 5px 8px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+
+.edit-btn {
+    background: orange;
+    color: white;
+}
+
+.delete-btn {
+    background: red;
+    color: white;
+}
+
+/* =====================
+   ABOUT PAGE
+===================== */
+.about {
+    background: white;
+    padding: 60px 0;
+}
+
+.about-img {
+    width: 300px;
+    border-radius: 50%;
+    margin: 20px 0;
+}
+
+.description {
+    max-width: 700px;
+    margin: auto;
+    color: #555;
+}
+.about-image img {
+    width: 300px;      /* cabbir caadi ah */
+    max-width: 100%;   /* ha ka bixin container-ka */
+    height: auto;      /* proportion waa la ilaaliyaa */
+    border-radius: 50%; /* haddii aad rabto round */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    display: block;
+    margin: 20px auto; /* dhexe u dhig */
+}
+
+/* =====================
+   TEAM SECTION
+===================== */
+.team {
+    background: #e5e7eb;
+    padding: 60px 0;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.team-card {
+    background: #60a5fa;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.team-card:hover {
+    transform: scale(1.05);
+}
+
+.team-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+/* =====================
+   SERVICES PAGE
+===================== */
+.services {
+    background: white;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+/* =====================
+   CONTACT PAGE
+===================== */
+.contact {
+    background: #f9fafb;
+    padding: 60px 0;
+}
+
+/* Grid-ka cards */
+.cards-grid {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+}
+
+/* Card */
+.card {
+    background: white;
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Hover — yar oo qurux badan */
+.card:hover {
+    transform: translateY(-6px);   /* halkii scale laga isticmaali lahaa */
+    box-shadow: 0 10px 22px rgba(0,0,0,0.15);
+}
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.contact .btn {
+    display: inline-block;  /* si button-ku u ahaado block-ish */
+    margin-top: 20px;       /* hoos u dhig */
+    padding: 10px 20px;     /* cabbir wanaagsan */
+    background-color: #2563eb;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact .btn:hover {
+    background-color: #1e40af;
+}
+
+
+/* =====================
+   FOOTER
+===================== */
+footer,
+.footer {
+    background: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 50px;
+}
+
+.social,
+.social-icons,
+.social-links {
+    margin: 15px 0;
+}
+
+.social a,
+.social-icons a,
+.social-links a {
+    color: white;
+    margin: 0 10px;
+    font-size: 18px;
+}
+
+.social a:hover,
+.social-icons a:hover,
+.social-links a:hover {
+    color: #a855f7;
+}
